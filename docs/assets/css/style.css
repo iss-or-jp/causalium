@@ -1,0 +1,118 @@
+*{box-sizing:border-box}
+html{background:#030609;color:white;scroll-behavior:smooth;--edge:7vw}
+body{margin:0;font:15px/2 Arial,"Noto Sans JP",sans-serif;letter-spacing:.05em}
+a,button{color:inherit;text-decoration:none;transition:.25s}
+a:hover,summary:hover{color:#9fdcff}
+header,footer,.controls,nav,.controls div,.cta{display:flex;align-items:center;justify-content:space-between}
+.skip{position:fixed;top:8px;left:8px;z-index:5;background:white;color:#07111e;padding:8px 14px;transform:translateY(-160%)}
+.skip:focus{transform:none;color:#07111e}
+header,.controls{position:absolute;left:5%;right:5%;z-index:2}
+header{top:4vh}
+header img,footer img{width:clamp(170px,16vw,245px);display:block}
+nav{gap:3vw;font-size:14px}
+.hero{position:relative;isolation:isolate;display:grid;align-items:center;min-height:max(680px,100svh);padding:120px var(--edge)}
+.sky,.sky img,.sky:after{position:absolute;inset:0;width:100%;height:100%}
+.sky{z-index:-1}
+.sky img{object-fit:cover;opacity:0;transition:opacity 1s}
+.sky img.active{opacity:1}
+.sky:after{content:"";background:linear-gradient(90deg,#000711aa,#00071188 32%,transparent 69%),linear-gradient(#01040b77,transparent 35%,transparent 60%,#02060dde)}
+small,.controls{font:12px/1.5 Arial,sans-serif;letter-spacing:.22em}
+small{color:#b8dbf5;letter-spacing:.06em}
+
+h1,h2{font:400 clamp(64px,7.3vw,136px)/1.35 "Yu Mincho","Hiragino Mincho ProN",serif;letter-spacing:.075em;margin:.24em 0}
+.intro p{font-size:clamp(16px,1.35vw,23px);letter-spacing:.12em;text-shadow:0 1px 9px black}
+.cta{margin-top:36px;background:#fff;color:#07111e;border-radius:3px;width:238px;padding:11px 24px;font-size:14px}
+.cta:hover,button:hover{background:#cbeaff;color:#051025}
+.cta span{font-size:20px;line-height:1}
+.controls{bottom:5vh}
+.controls a{display:flex;gap:16px;align-items:center}
+.controls a:before{content:"";height:40px;width:1px;background:#fff}
+.controls div{gap:12px}
+output{margin-right:12px;letter-spacing:.1em}
+button{background:#00142a33;border:1px solid #ffffff91;border-radius:50%;width:46px;height:46px;font-size:21px;cursor:pointer}
+h2{font-size:clamp(36px,4vw,78px);line-height:1.5;margin:30px 0}
+#vision,article{padding:clamp(98px,11vw,200px) var(--edge)}
+#vision{max-width:1200px;margin:auto}
+section:not(.hero) p{max-width:36em;color:#ccd4df;line-height:2.2}
+#vision p{margin:24px 0;max-width:40em;font-size:clamp(16px,1.4vw,21px)}
+#vision .note{font-size:14px}
+.banner{width:100%;height:clamp(260px,48vh,640px);object-fit:cover;display:block}
+article{display:grid;grid-template-columns:1fr 1fr;gap:8vw}
+details{border-top:1px solid #536171}
+details:last-child{border-bottom:1px solid #536171}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px;padding:23px 0;font-size:clamp(17px,1.55vw,26px)}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"＋";flex:none}
+details[open] summary:after{content:"−"}
+details p{margin:0 0 28px}
+.note{font-size:13px}
+footer{padding:50px 5%;font-size:12px;gap:22px;flex-wrap:wrap}
+@media(max-width:760px){
+header{flex-wrap:wrap;gap:18px;top:22px}
+header img{width:154px}
+nav{font-size:12px;gap:18px}
+.hero{padding-top:clamp(130px,18svh,158px);align-items:start}
+h1{font-size:12vw;white-space:nowrap}
+.intro p{font-size:14px;letter-spacing:.035em}
+.sky img{object-position:66% center;top:15%;height:85%;mask-image:linear-gradient(transparent,black 20%)}
+.sky:after{background:linear-gradient(#02071180,#030713ba 42%,transparent 65%,#010612ed)}
+.cta{margin-top:22px;width:214px;padding:9px 18px}
+small,.controls{font-size:12px}
+.controls div{gap:7px}
+article{display:block}
+article>div+div{margin-top:42px}
+#vision p{text-align:left}
+footer{flex-direction:column;align-items:start}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* Reading sections */
+.block{padding:clamp(75px,9vw,165px) max(var(--edge), (100% - 1180px)/2)}
+#faq{background:#09121e}
+#faq summary{font:inherit;font-size:clamp(16px,1.45vw,22px);display:flex;justify-content:space-between;gap:16px}
+#faq details p{max-width:52em}
+.closing{padding:12vw var(--edge);background:linear-gradient(90deg,#000a,transparent),url(../images/observatory.webp) center/cover}
+@media(max-width:900px){
+nav{gap:14px;font-size:12px}
+}
+@media(max-width:760px){
+header{gap:12px}
+nav{width:100%;gap:5px;font-size:12px}
+.closing{background-position:82% center;padding:120px var(--edge)}
+.closing h2{font-size:7.4vw}
+.block h2{font-size:7.6vw}
+}
+
+.language{font:14px/1.5 sans-serif;border-bottom:1px solid #ffffff8c;padding:7px 0}
+html[lang=en] body{letter-spacing:.015em;line-height:1.7}
+html[lang=en] h1{font:400 clamp(78px,8.2vw,154px)/.95 Georgia,serif;letter-spacing:-.04em}
+html[lang=en] h2{font-family:Georgia,serif;letter-spacing:-.02em;line-height:1.12}
+html[lang=en] .intro p{letter-spacing:.02em}
+html[lang=en] section:not(.hero) p{line-height:1.75}
+html[lang=en] .cta{width:fit-content;max-width:100%;gap:24px}
+@media(max-width:1050px){nav{gap:1.6vw;font-size:12px}}
+@media(max-width:760px){
+.language{order:1;font-size:12px;padding:5px 12px}
+nav{order:2;gap:3px;font-size:12px}
+html[lang=en] h1{font-size:min(16vw,90px)}
+html[lang=en] .intro p{font-size:clamp(13px,3.7vw,17px)}
+}
+:focus-visible{outline:3px solid #ffdc94;outline-offset:5px}
+.closing a,#faq details a{text-decoration:underline;text-underline-offset:6px}
+.closing p{max-width:28em!important}
+h2{text-wrap:balance}
+.controls a{letter-spacing:.06em;font-size:14px}
+@media(max-width:760px){
+  #vision h2{font-size:6.1vw}
+  html[lang=en] #vision h2{font-size:9vw}
+  .intro p{letter-spacing:0;font-size:clamp(12px,3.55vw,16px)}
+  html[lang=en] .intro p{font-size:clamp(14px,3.9vw,17px);max-width:24em}
+  html[lang=en] .intro p br{display:none}
+  .intro p{text-wrap:balance}
+  nav a{padding:7px 0}
+  header{gap:6px}
+  .hero{padding-top:clamp(140px,18svh,158px)}
+  .closing{background-image:linear-gradient(#0009,#0009),url(../images/observatory.webp)}
+}
+details:not([open]) > :not(summary){display:none}
+.controls .slides[hidden]{display:none}

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="596" height="128" viewBox="0 0 596 128" fill="#FFFFFF" color="#FFFFFF" role="img">
+  <title>CAUSALIUM</title>
+  <path d="M95 32A47 47 0 0 0 18 81L31 75C21 40 61 10 95 32ZM22 89A47 47 0 0 0 105 84C84 106 54 104 37 85Z"/>
+  <path d="M8 66C-12 103 65 73 90 51C64 67 5 94 8 66Z"/>
+  <path d="M102 26C104 43 106 46 122 48C106 50 104 53 102 70C100 53 98 50 82 48C98 46 100 43 102 26Z"/>
+  <circle cx="62" cy="53" r="5"/>
+  <g transform="translate(150 43)" fill="none" stroke="currentColor" stroke-width="5">
+    <path d="M36 7A21 21 0 1 0 36 35"/>
+    <path id="a" d="M50 43L68 0H70L88 43M57 28H81"/>
+    <path id="u" d="M104 0V25C104 48 138 48 138 25V0"/>
+    <path d="M186 6C177 -4 157 -1 157 10C157 25 186 17 186 32C186 44 166 46 155 35"/>
+    <path d="M201 43L219 0H221L239 43M208 28H232M257 0V42H283M301 0V44M324 0V25C324 48 358 48 358 25V0M381 44V1H382L401 32L420 1H421V44"/>
+  </g>
+</svg>
