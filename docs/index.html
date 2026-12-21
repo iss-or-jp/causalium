@@ -21,7 +21,7 @@
 </header>
 <main id="main" tabindex="-1">
 <section class="hero">
-<div class="sky" aria-hidden="true"><img class="active" src="assets/images/earth.webp" fetchpriority="high" alt=""><img src="assets/images/web.webp" alt=""><img src="assets/images/galaxy.webp" alt=""></div>
+<div class="sky" aria-hidden="true"><img class="active" src="assets/images/earth.webp" fetchpriority="high" alt=""></div>
 <div class="intro">
 <h1>An atlas of<br>causality.</h1>
 <p>What causes what? <br>We’re bringing research across disciplines onto one map.</p>
@@ -30,7 +30,9 @@
 <div class="controls">
 <a href="#atlas">Example</a>
 <div class="slides" hidden role="group" aria-label="Choose background image">
-<output>01　/　03</output>
+<output aria-live="off">01 / 10</output>
+<div class="track" aria-hidden="true"><i></i></div>
+<button class="toggle"></button>
 <button aria-label="Previous background">←</button><button aria-label="Next background">→</button>
 </div></div>
 </section>
