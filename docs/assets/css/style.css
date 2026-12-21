@@ -19,7 +19,7 @@ nav{gap:3vw;font-size:14px}
 small,.controls{font:12px/1.5 Arial,sans-serif;letter-spacing:.22em}
 small{color:#b8dbf5;letter-spacing:.06em}
 
-h1,h2{font:400 clamp(64px,7.3vw,136px)/1.35 "Yu Mincho","Hiragino Mincho ProN",serif;letter-spacing:.075em;margin:.24em 0}
+h1,h2{font:400 clamp(64px,7.3vw,136px)/1.35 "Noto Serif JP","Yu Mincho","Hiragino Mincho ProN",serif;letter-spacing:.075em;margin:.24em 0}
 .intro p{font-size:clamp(16px,1.35vw,23px);letter-spacing:.12em;text-shadow:0 1px 9px black}
 .cta{margin-top:36px;background:#fff;color:#07111e;border-radius:3px;width:190px;padding:11px 24px;font-size:14px}
 .cta:hover,button:hover{background:#cbeaff;color:#051025}
@@ -85,8 +85,8 @@ nav{width:100%;gap:5px;font-size:12px}
 
 .language{font:14px/1.5 sans-serif;border-bottom:1px solid #ffffff8c;padding:7px 0}
 html[lang=en] body{letter-spacing:.015em;line-height:1.7}
-html[lang=en] h1{font:400 clamp(78px,8.2vw,154px)/.95 Georgia,serif;letter-spacing:-.04em}
-html[lang=en] h2{font-family:Georgia,serif;letter-spacing:-.02em;line-height:1.12}
+html[lang=en] h1{font:400 clamp(78px,8.2vw,154px)/.95 "Cormorant Garamond",Georgia,serif;letter-spacing:-.04em}
+html[lang=en] h2{font-family:"Cormorant Garamond",Georgia,serif;letter-spacing:-.02em;line-height:1.12}
 html[lang=en] .intro p{letter-spacing:.02em}
 html[lang=en] section:not(.hero) p{line-height:1.75}
 html[lang=en] .cta{width:fit-content;max-width:100%;gap:24px}
