@@ -10,6 +10,7 @@
 <link rel="alternate" hreflang="ja" href="index.html">
 <link rel="icon" href="../assets/brand/CAUSALIUM_mark_white.svg">
 <link rel="stylesheet" href="../assets/css/style.css">
+<script defer src="../assets/js/site.js"></script>
 </head>
 <body id="top">
 <a class="skip" href="#main">本文へ移動</a>
@@ -20,7 +21,7 @@
 </header>
 <main id="main" tabindex="-1">
 <section class="hero">
-<div class="sky" aria-hidden="true"><img src="../assets/images/atlas-0.webp" fetchpriority="high" alt=""></div>
+<div class="sky" aria-hidden="true"><img class="active" src="../assets/images/atlas-0.webp" fetchpriority="high" alt=""></div>
 <div class="intro">
 <h1>因果の星図。</h1>
 <p>何が、何を変えるのか。<br>分野を越えて、研究の知見を一枚の地図に。</p>
@@ -28,7 +29,12 @@
 </div>
 <div class="controls">
 <a href="#atlas">問いの例</a>
-</div>
+<div class="slides" hidden role="group" aria-label="背景画像の切り替え">
+<output aria-live="off">01 / 10</output>
+<div class="track" aria-hidden="true"><i></i></div>
+<button class="toggle"></button>
+<button aria-label="前の背景">←</button><button aria-label="次の背景">→</button>
+</div></div>
 </section>
 <section id="vision">
 <h2>街路樹を植えると、<br>人は長く歩くようになるか。</h2>
