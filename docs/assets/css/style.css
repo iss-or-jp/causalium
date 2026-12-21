@@ -1,9 +1,9 @@
 *{box-sizing:border-box}
 html{background:#030609;color:white;scroll-behavior:smooth;--edge:7vw}
 body{margin:0;font:15px/2 Arial,"Noto Sans JP",sans-serif;letter-spacing:.05em}
-a,button{color:inherit;text-decoration:none;transition:.25s}
+a{color:inherit;text-decoration:none;transition:.25s}
 a:hover,summary:hover{color:#9fdcff}
-header,footer,.controls,nav,.controls div,.cta{display:flex;align-items:center;justify-content:space-between}
+header,footer,.controls,nav,.cta{display:flex;align-items:center;justify-content:space-between}
 .skip{position:fixed;top:8px;left:8px;z-index:5;background:white;color:#07111e;padding:8px 14px;transform:translateY(-160%)}
 .skip:focus{transform:none;color:#07111e}
 header,.controls{position:absolute;left:5%;right:5%;z-index:2}
@@ -22,14 +22,11 @@ small{color:#b8dbf5;letter-spacing:.06em}
 h1,h2{font:400 clamp(64px,7.3vw,136px)/1.35 "Yu Mincho","Hiragino Mincho ProN",serif;letter-spacing:.075em;margin:.24em 0}
 .intro p{font-size:clamp(16px,1.35vw,23px);letter-spacing:.12em;text-shadow:0 1px 9px black}
 .cta{margin-top:36px;background:#fff;color:#07111e;border-radius:3px;width:190px;padding:11px 24px;font-size:14px}
-.cta:hover,button:hover{background:#cbeaff;color:#051025}
+.cta:hover{background:#cbeaff;color:#051025}
 .cta span{font-size:20px;line-height:1}
 .controls{bottom:5vh}
 .controls a{display:flex;gap:16px;align-items:center}
 .controls a:before{content:"";height:40px;width:1px;background:#fff}
-.controls div{gap:12px}
-output{margin-right:12px;letter-spacing:.1em}
-button{background:#00142a33;border:1px solid #ffffff91;border-radius:50%;width:46px;height:46px;font-size:21px;cursor:pointer}
 h2{font-size:clamp(36px,4vw,78px);line-height:1.5;margin:30px 0}
 #vision,article{padding:clamp(98px,11vw,200px) var(--edge)}
 #vision{max-width:1200px;margin:auto}
@@ -54,11 +51,10 @@ nav{font-size:12px;gap:18px}
 .hero{padding-top:clamp(130px,18svh,158px);align-items:start}
 h1{font-size:12vw;white-space:nowrap}
 .intro p{font-size:14px;letter-spacing:.035em}
-.sky img{object-position:76% center;top:27%;height:73%;mask-image:linear-gradient(transparent,black 20%)}
-.sky:after{background:linear-gradient(#02071180,#030713ac 41%,transparent 65%,#010612ed)}
+.sky img{object-position:70% center;left:-76%;width:180%;top:40%;height:56%;mask-image:linear-gradient(transparent,black 18%,black 84%,transparent)}
+.sky:after{background:linear-gradient(#02071180,#030713ac 41%,transparent 56%,transparent 81%,#010612ed)}
 .cta{margin-top:22px;width:180px;padding:9px 18px}
 small,.controls{font-size:12px}
-.controls div{gap:7px}
 article{display:block}
 article>div+div{margin-top:42px}
 #vision p{text-align:left}
@@ -71,7 +67,7 @@ footer{flex-direction:column;align-items:start}
 #faq{background:#0a1018}
 #faq summary{font:inherit;font-size:clamp(16px,1.45vw,22px);display:flex;justify-content:space-between;gap:16px}
 #faq details p{max-width:52em}
-.closing{padding:12vw var(--edge);background:linear-gradient(90deg,#000a,transparent),url(../images/observatory.webp) center/cover}
+.closing{padding:12vw var(--edge);background:linear-gradient(90deg,#000a,transparent),url(../images/atlas-0.webp) center/cover}
 @media(max-width:900px){
 nav{gap:14px;font-size:12px}
 }
@@ -112,10 +108,9 @@ h2{text-wrap:balance}
   nav a{padding:7px 0}
   header{gap:6px}
   .hero{padding-top:clamp(140px,18svh,158px)}
-  .closing{background-image:linear-gradient(#0009,#0009),url(../images/observatory.webp)}
+  .closing{background-image:linear-gradient(#0009,#0009),url(../images/atlas-0.webp)}
 }
 details:not([open]) > :not(summary){display:none}
-.controls .slides[hidden]{display:none}
 
 header{padding-bottom:18px;border-bottom:1px solid #ffffff30}
 nav a{position:relative}
@@ -123,12 +118,6 @@ nav a:after{content:"";position:absolute;inset:auto 0 0;height:1px;background:cu
 nav a:hover:after,nav a:focus-visible:after{transform:scaleX(1)}
 .cta span{transition:transform .3s}
 .cta:hover span{transform:translateY(4px)}
-.controls .track{width:clamp(72px,11vw,200px);height:2px;background:#ffffff40;margin-right:12px}
-.track i{width:100%;height:100%;background:#d8eaff;transform-origin:left;transform:scaleX(0)}
-.toggle{display:grid;place-items:center;border-color:transparent}
-.toggle:before{content:"";border:6px solid transparent;border-left:10px solid currentColor;margin-left:8px}
-.toggle.playing:before{margin:0;width:4px;height:12px;border:solid currentColor;border-width:0 2px}
-output{font-variant-numeric:tabular-nums;white-space:nowrap}
 #vision .note{color:#a2b4c6;border-left:1px solid #73889c;padding-left:16px}
 article h2{margin-top:0}
 summary{align-items:center;line-height:1.55;transition:color .3s}
@@ -147,10 +136,6 @@ details[open] p{animation:reveal .42s ease-out}
 @media(max-width:760px){
   header{padding-bottom:4px}
   .controls{bottom:4svh}
-  .controls .track{position:absolute;bottom:-10px;left:0;width:100%;height:1px}
-  .controls .slides{gap:3px}
-  output{margin-right:3px;letter-spacing:.04em}
-  button{width:42px;height:42px}
   .controls a{font-size:12px;gap:8px}
   .controls a:before{display:none}
   article h2{font-size:8vw}
