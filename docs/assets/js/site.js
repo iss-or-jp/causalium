@@ -4,7 +4,7 @@ const slides = hero.querySelector('.slides');
 const [toggle, previous, next] = slides.querySelectorAll('button');
 const bar = slides.querySelector('i');
 const motion = matchMedia('(prefers-reduced-motion: reduce)');
-const names = ['atlas-0', 'currents', 'earth', 'echo', 'arbor',
+const names = ['earth', 'atlas-0', 'currents', 'echo', 'arbor',
   'sky-1', 'prism', 'strata', 'chords', 'observatory'];
 const labels = document.documentElement.lang === 'ja'
   ? ['自動再生', '一時停止'] : ['Play slideshow', 'Pause slideshow'];
